@@ -4,7 +4,7 @@
 
 ## Текущее направление
 
-Версия 3 использует светлую сетку, крупную типографику и два проекта с реальными изображениями. Ориентиры по композиции: [Architectural bureau](https://www.behance.net/gallery/105060799/Architectural-bureau-Website-redesign) и [HAOS](https://www.behance.net/gallery/241924743/Branding-for-an-architecture-studio) на Behance. Появление секций вдохновлено [Fade Content](https://www.reactbits.dev/animations/fade-content) из React Bits и реализовано без внешней библиотеки. Это самостоятельная композиция, не копия макетов. Права на коммерческое повторное использование фотографий не подтверждены.
+Версия 4 опирается на [SOLUM — architectural bureau](https://www.behance.net/gallery/232043649/SOLUM-architectural-bureau): просторная сетка, спокойная типографика, крупные фотографии. Использованы идеи [Fade Content](https://reactbits.dev/animations/fade-content), [Split Text](https://reactbits.dev/get-started/index) и [Magnet](https://reactbits.dev/get-started/index). Эффекты написаны на CSS и нативном JavaScript без сторонних библиотек; появления запускаются через IntersectionObserver один раз, магнит включается только для точного указателя, а при reduced motion отключается. Права на коммерческое повторное использование фотографий не подтверждены.
 
 ## Проверка фактов и источники
 
@@ -33,5 +33,5 @@
 
 ## Публикация
 
-GitHub Pages публикует текущий вариант из корня `main`: https://flapsong.github.io/arhigrupp-redesign-demo/ . Архивы версий: `/versions/v1/`, `/versions/v2/`, `/versions/v3/`. Следующие снимки сохранять в `versions/v4/` и далее, не перезаписывая старые версии.
+GitHub Pages публикует текущий вариант из корня `main`: https://flapsong.github.io/arhigrupp-redesign-demo/ . Архивы версий: `/versions/v1/`, `/versions/v2/`, `/versions/v3/`, `/versions/v4/`. Следующие снимки сохранять в `versions/v5/` и далее, не перезаписывая старые версии.
 
