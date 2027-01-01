@@ -15,4 +15,57 @@
 @media(max-width:380px){.hero h1{font-size:44px}.hero-top{font-size:9px}.hero-bottom{font-size:9px}.expertise h2{font-size:55px}.expertise-list summary strong{font-size:28px}.contact-button{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js-motion .hero-title-row>*{animation:none}.project-photo img,.expertise-list summary b{transition:none}}
 @media(max-width:700px){.hero-top{flex-direction:column;align-items:flex-start;gap:6px}}
+/* v6: stronger reading scale and responsive balance */
+body{font-size:16px}
+.header nav a,.header-link{font-size:14px}
+.hero-top,.hero-bottom{font-size:13px}
+.hero-title-row>p{font-size:18px;max-width:480px}
+.hero-cta,.contact-button{font-size:15px}
+.hero-visual-caption{font-size:14px}
+.hero-visual-caption a{font-size:12px}
+.section{padding-block:94px}
+.section-heading,.reviews-head{margin-bottom:38px}
+.label{font-size:14px;gap:11px}
+.red-dot{width:9px;height:9px}
+.section-intro,.reviews-head>p{font-size:16px;max-width:350px;line-height:1.6}
+.project-meta{font-size:13px}
+.project-card>p{font-size:16px;line-height:1.65}
+.source{font-size:13px}
+.all-projects{font-size:15px}
+.expertise{padding:94px 0}
+.expertise-inner>div:first-child>p:last-child{font-size:16px;max-width:420px}
+.expertise-list summary span{font-size:13px}
+.expertise-list details p{font-size:16px;max-width:470px}
+.about{grid-template-columns:minmax(245px,34%) minmax(0,1fr);gap:clamp(30px,5vw,95px);align-items:center}
+.about-side{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between}
+.about-year{border-top:1px solid var(--line);padding-top:24px;display:flex;flex-direction:column;gap:0}
+.about-year strong{font:500 clamp(72px,8vw,130px)/1 var(--display);letter-spacing:-.09em;color:var(--accent)}
+.about-year span{font-size:17px;font-weight:700;line-height:1.5;margin-top:8px}
+.about-main h2{font-size:clamp(46px,4.9vw,76px)}
+.about-main>p{font-size:19px;max-width:650px;line-height:1.7;margin-top:28px}
+.under-link{font-size:14px}
+.review-track figure{min-height:320px}
+.review-track strong{font-size:15px}
+.review-track figcaption span,.review-track figcaption a{font-size:13px}
+.contact>div:last-child>p{font-size:16px}
+.footer p{font-size:13px}
+.footer nav{font-size:13px}
+.header nav a{position:relative}
+.header nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:2px;background:var(--accent);transition:right .25s ease}
+.header nav a:hover::after,.header nav a:focus-visible::after{right:0}
+.hero-cta span,.header-link span,.contact-button span,.all-projects span,.under-link span{transition:transform .25s ease}
+.hero-cta:hover span,.header-link:hover span,.contact-button:hover span,.all-projects:hover span,.under-link:hover span{transform:translate(4px,-4px)}
+.project-card{transition:transform .35s ease}
+.project-card:hover{transform:translateY(-8px)}
+.round-arrow{transition:transform .35s ease,background .35s ease}
+.project-photo:hover .round-arrow{transform:translate(-5px,-5px);background:var(--ink)}
+.review-track figure{transition:transform .35s ease,background .35s ease}
+.review-track figure:hover{transform:translateY(-7px);background:#39483e}
+.expertise-list summary{transition:color .25s ease,padding-left .25s ease}
+.expertise-list summary:hover{color:var(--accent);padding-left:8px}
+.motion-item{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--motion-delay,0ms)}
+.motion-item.in-view{opacity:1;transform:none}
+@media(max-width:1100px){.hero-title-row>p{font-size:16px}.about{grid-template-columns:minmax(210px,32%) minmax(0,1fr);gap:35px}.about-main h2{font-size:clamp(44px,5.1vw,65px)}.about-year strong{font-size:clamp(70px,8vw,100px)}}
+@media(max-width:700px){body{font-size:15px}.header nav a{font-size:13px}.hero-top,.hero-bottom{font-size:11px}.hero-title-row>p{font-size:16px}.section{padding-block:70px}.section-intro,.reviews-head>p{font-size:15px}.project-meta{font-size:12px}.project-card>p{font-size:15px}.expertise{padding:70px 0}.expertise-inner>div:first-child>p:last-child,.expertise-list details p{font-size:15px}.about{display:block}.about-side{display:block}.about-year{margin-top:22px;padding-top:16px}.about-year strong{font-size:72px}.about-year span{font-size:15px}.about-main{margin-top:38px}.about-main h2{font-size:clamp(43px,9vw,61px)}.about-main>p{font-size:16px}.review-track figure{min-height:240px}.review-track strong{font-size:14px}.review-track figcaption span,.review-track figcaption a{font-size:12px}.contact>div:last-child>p{font-size:15px}.footer p,.footer nav{font-size:12px}}
+@media(prefers-reduced-motion:reduce){.motion-item{opacity:1;transform:none;transition:none}.project-card,.review-track figure,.round-arrow,.hero-cta span,.header-link span,.contact-button span,.all-projects span,.under-link span,.header nav a::after,.expertise-list summary{transition:none}}
 
