@@ -4,7 +4,7 @@
 
 ## Текущее направление
 
-Версия 4 опирается на [SOLUM — architectural bureau](https://www.behance.net/gallery/232043649/SOLUM-architectural-bureau): просторная сетка, спокойная типографика, крупные фотографии. Использованы идеи [Fade Content](https://reactbits.dev/animations/fade-content), [Split Text](https://reactbits.dev/get-started/index) и [Magnet](https://reactbits.dev/get-started/index). Эффекты написаны на CSS и нативном JavaScript без сторонних библиотек; появления запускаются через IntersectionObserver один раз, магнит включается только для точного указателя, а при reduced motion отключается. Права на коммерческое повторное использование фотографий не подтверждены.
+Версия 5 опирается на отраслевую структуру [ConBiz на GrayGrids](https://graygrids.com/templates/conbiz-free-bootstrap-template-for-construction-and-builder-company): крупный первый экран, направления работы и портфолио. Визуальный язык и код сделаны заново для АрхиГрупп. Кнопки и раскрывающиеся блоки услуг разработаны с опорой на [Preline Buttons](https://preline.co/docs/components/buttons.html) и [Preline Accordion](https://preline.co/docs/components/accordion.html). Раскрытие работает на нативном `details`, без загрузки библиотеки. Анимация первого экрана короткая и отключается при reduced motion. Права на коммерческое повторное использование фотографий не подтверждены.
 
 ## Проверка фактов и источники
 
@@ -33,5 +33,5 @@
 
 ## Публикация
 
-GitHub Pages публикует текущий вариант из корня `main`: https://flapsong.github.io/arhigrupp-redesign-demo/ . Архивы версий: `/versions/v1/`, `/versions/v2/`, `/versions/v3/`, `/versions/v4/`. Следующие снимки сохранять в `versions/v5/` и далее, не перезаписывая старые версии.
+GitHub Pages публикует текущий вариант из корня `main`: https://flapsong.github.io/arhigrupp-redesign-demo/ . Архивы версий: `/versions/v1/`, `/versions/v2/`, `/versions/v3/`, `/versions/v4/`, `/versions/v5/`. Следующие снимки сохранять в `versions/v6/` и далее, не перезаписывая старые версии.
 
