@@ -2,52 +2,52 @@
 <html lang="ru"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>АрхиГрупп — архитектура Барнаула</title>
-<meta name="theme-color" content="#152747"><link rel="icon" href="data:,">
+<meta name="theme-color" content="#a32620"><link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" media="print" onload="this.media='all'">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:#1d2f57;color:#fff;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+html,body{background:#221c1b;color:#fff;font-family:var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-:root{--sans:Montserrat,Arial,sans-serif;--pad:clamp(22px,5vw,120px);--lav:#ded4fa;--serif:'Playfair Display',Georgia,serif}
+:root{--sans:Montserrat,Arial,sans-serif;--pad:clamp(22px,5vw,120px);--red:#a32620;--signal:#ff5145;--serif:'Playfair Display',Georgia,serif}
 html{background:transparent;scroll-snap-type:y proximity;scroll-behavior:smooth}
-body{background:#122744;line-height:1.55;font-size:clamp(16px,1.22vw,22px)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--lav);outline-offset:5px}
+body{background:#221c1b;line-height:1.55;font-size:clamp(16px,1.22vw,22px)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff7568;outline-offset:5px}
 #stage,.layer,#shade{position:fixed;inset:0;pointer-events:none}
-#stage{overflow:hidden;background:#192f58}
+#stage{overflow:hidden;background:#301a18}
 .layer{opacity:0;will-change:transform,opacity}
 .layer:first-child{opacity:1;transform:scale(1.09)}
 .layer img{width:100%;height:100%;object-fit:cover;object-position:58% center}
-#shade{background:linear-gradient(180deg,#0d1d3ee6,transparent 28%,transparent 66%,#081932de),linear-gradient(90deg,#0f2345ed 0%,#152952a8 36%,#23366417 70%,#10204352)}
-#veil{position:absolute;inset:0;background:#0d2143;opacity:0}
+#shade{background:linear-gradient(180deg,#191514b8,transparent 28%,transparent 66%,#170d0ce8),linear-gradient(90deg,#200e0ded 0%,#391715aa 36%,#39171512 70%,#1d141459)}
+#veil{position:absolute;inset:0;background:#361210;opacity:0}
 header,footer,.rail,dialog{z-index:5;position:fixed}
-header{inset:0 0 auto;padding:18px var(--pad) 14px;background:linear-gradient(#0e2043a6,transparent)}
+header{inset:0 0 auto;padding:10px var(--pad) 15px;background:#fff;color:#201c1b;box-shadow:0 2px 18px #210c0c14}
 .util,nav.main,.links,footer,.controls,.action,.book,.rail a,.menuHead{display:flex;align-items:center}
 .util,nav.main,footer,.menuHead{justify-content:space-between}
-.util{font-size:clamp(13px,.97vw,17px);margin-bottom:10px;color:#f0f3ff}
-.brand{font:400 clamp(30px,2.65vw,56px)/1.2 var(--serif);letter-spacing:-.03em}
-.brand:before{content:'';display:inline-block;width:.35em;height:.67em;background:var(--lav);transform:skew(-22deg);margin-right:.27em}
+.util{font-size:clamp(13px,.97vw,17px);margin-bottom:10px;color:#675551}
+.brand{font:700 clamp(28px,2.35vw,52px)/1.2 var(--sans);letter-spacing:-.05em}
+.brand:before{content:'';display:inline-block;width:.52em;height:.83em;vertical-align:-.05em;background:var(--red);transform:skew(-22deg);margin-right:.27em}
 .links{gap:2.5vw;font-size:clamp(15px,1.1vw,21px)}
 .links a{border-bottom:2px solid transparent;padding:5px 0}
-.links a:is(:hover,.on){border-color:var(--lav)}
-.book,.action{gap:22px;background:var(--lav);color:#18294a;width:fit-content;padding:14px 24px;font-weight:600;font-size:clamp(15px,1.1vw,20px);transition:background .3s,transform .3s}
-.book:hover,.action:hover{background:white;transform:translateY(-3px)}
+.links a:is(:hover,.on){border-color:var(--red)}
+.book,.action{gap:22px;background:var(--red);color:white;width:fit-content;padding:14px 24px;font-weight:600;font-size:clamp(15px,1.1vw,20px);transition:background .3s,transform .3s}
+.book:hover,.action:hover{background:#801813;transform:translateY(-3px)}
 .controls{gap:24px}
 .burger{width:36px;height:44px;display:grid;align-content:center;gap:7px}
-.burger i{height:2px;background:white}
+.burger i{height:2px;background:var(--red)}
 main{position:relative}
 section{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:155px var(--pad) 125px;scroll-snap-align:start}
-.copy{width:min(47vw,850px);text-shadow:0 2px 20px #06183a55}
+.copy{width:min(47vw,850px);text-shadow:0 2px 20px #17050477}
 h1,h2,blockquote{font:400 clamp(52px,5.6vw,124px)/1.09 var(--serif);letter-spacing:-.035em;text-wrap:balance}
 h1{font-size:clamp(55px,5.9vw,135px)}
 .eyebrow{font-size:1.04em;margin-bottom:16px;display:flex;align-items:center;gap:16px}
-.eyebrow:before{content:'';height:2px;width:46px;background:var(--lav)}
+.eyebrow:before{content:'';height:4px;width:46px;background:var(--signal)}
 p{max-width:48ch;margin-top:24px}
 .action{margin-top:32px;text-shadow:none;padding:17px 26px}
 .action span{font-size:1.3em;line-height:1}
 .source{display:inline-block;margin-top:24px;border-bottom:1px solid #fff9;font-size:.95em}
-.source:hover,summary:hover,.util a:hover,dialog a:hover{color:var(--lav)}
+.source:hover,summary:hover,dialog a:hover{color:#ffaaa2}.util a:hover,.links a:is(:hover,.on){color:var(--red)}
 .wide{width:min(70vw,1150px)}
 details{border-bottom:1px solid #fff6;max-width:850px}
 details:first-of-type{margin-top:28px;border-top:1px solid #fff6}
@@ -57,18 +57,18 @@ summary:after{content:'+';transition:transform .28s}
 details[open] summary:after{transform:rotate(45deg)}
 details p{margin:0 0 20px;max-width:65ch}
 blockquote{font-size:clamp(32px,3.8vw,82px);margin:22px 0}
-figcaption{color:#e4e9ff}
+figcaption{color:#fff4ef}
 figure[hidden]{display:none}
 .revs{display:flex;gap:15px;align-items:center;margin-top:28px}
 .circle{width:50px;height:50px;border-radius:50%;border:1px solid #fffb;display:grid;place-items:center;transition:background .25s,color .25s;font-size:24px;flex-shrink:0}
-.circle:hover{background:white;color:#162946}
+.circle:hover{background:white;color:#a32620}
 .rail{right:var(--pad);top:25%;bottom:23%;display:flex;flex-direction:column;justify-content:space-between;align-items:center;width:22px}
 .line,.line i{position:absolute;width:2px;inset:0 auto 0 10px;background:#ffffff75;pointer-events:none}
-.line i{left:0;background:white;transform-origin:top;transform:scaleY(var(--progress,0))}
+.line i{left:0;background:var(--signal);transform-origin:top;transform:scaleY(var(--progress,0))}
 .rail a{width:44px;height:44px;justify-content:center;position:relative;flex-shrink:0}
-.rail a:after{content:'';width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 6px #0e204366;transition:transform .35s}
-.rail a.on:after{transform:scale(1.55);box-shadow:0 0 0 4px #fff5}
-.rail span{position:absolute;right:44px;white-space:nowrap;opacity:0;transition:opacity .3s;text-shadow:0 1px 5px #0c193a,0 1px 12px #0c193a;font-weight:600;font-size:16px}
+.rail a:after{content:'';width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 6px #18090888;transition:transform .35s}
+.rail a.on:after{transform:scale(1.55);background:var(--red);box-shadow:0 0 0 2px white,0 0 0 6px #a3262044}
+.rail span{position:absolute;right:44px;white-space:nowrap;opacity:0;transition:opacity .3s;text-shadow:0 1px 5px #260b0a,0 1px 12px #260b0a;font-weight:600;font-size:16px}
 .rail a:is(.on,:hover,:focus-visible) span{opacity:1}
 footer{bottom:0;left:0;right:0;padding:16px var(--pad) 4vh;pointer-events:none}
 footer a{pointer-events:auto}
@@ -77,9 +77,9 @@ footer a{pointer-events:auto}
 .num span{position:absolute;inset:0;transition:opacity .28s,transform .28s}
 .dashes{display:flex;gap:7px;position:absolute;left:50%;transform:translateX(-50%)}
 .dashes i{height:3px;width:2vw;background:#ffffff66;transition:width .35s,background .35s}
-.dashes i.on{width:3.5vw;background:white}
-dialog{background:#162b50;color:white;border:0;margin:0 0 0 auto;width:min(460px,100%);height:100%;max-height:100%;max-width:100%;padding:32px;overflow:auto}
-dialog::backdrop{background:#08173799}
+.dashes i.on{width:3.5vw;background:var(--signal)}
+dialog{background:#341311;color:white;border:0;margin:0 0 0 auto;width:min(460px,100%);height:100%;max-height:100%;max-width:100%;padding:32px;overflow:auto}
+dialog::backdrop{background:#1e0909aa}
 body:has(dialog[open]){overflow:hidden}
 dialog nav{display:grid;margin:25px 0}
 dialog nav a{padding:9px 0;font:28px var(--serif);border-bottom:1px solid #ffffff44}
@@ -87,21 +87,21 @@ dialog nav a{padding:9px 0;font:28px var(--serif);border-bottom:1px solid #fffff
 .archive a{padding:8px 0;text-decoration:underline}
 @media(max-width:1050px){
 .links{display:none}.copy{width:70vw}.rail span,.dashes{display:none}
-#shade{background:linear-gradient(#0b1c3bea,transparent 27%,#091c39b0 75%,#091c39ed),linear-gradient(90deg,#142c53da,#12264924)}
+#shade{background:linear-gradient(#211111cd,transparent 27%,#2b0d0dbe 75%,#1d0b0bf5),linear-gradient(90deg,#281211dd,#32121122)}
 }
 @media(max-width:680px){
-header{padding-top:12px}.util{font-size:12px;margin-bottom:6px}.brand{font-size:28px}.book{display:none}.copy{width:100%}
-section{padding:115px 38px 108px var(--pad);align-items:flex-end}
+header{padding-block:7px}.util{margin-bottom:0}.util{font-size:12px;margin-bottom:6px}.brand{font-size:28px}.book{display:none}.copy{width:100%}
+section{padding:125px 38px 108px var(--pad);align-items:flex-end}
 h1,h2{font-size:clamp(34px,9.3vw,60px)}.eyebrow{font-size:16px;margin-bottom:12px;gap:10px}.eyebrow:before{width:26px}
-#shade{background:linear-gradient(#091b3be6, #10274d33 27%,#091f40ce 55%,#071933fa 100%)}
+#shade{background:linear-gradient(#261313bd, #230b0b33 27%,#2c100fda 55%,#180909fa 100%)}
 .rail{right:5px;top:24%;bottom:22%}.rail a{width:32px;height:32px}.rail a:after{width:6px;height:6px}
 footer{padding-bottom:18px}.caption{font-size:0;gap:0}.circle{width:44px;height:44px}.counter{gap:8px}
 p,.source{margin-top:15px}.action{margin-top:22px;padding:14px 17px;gap:14px}
 summary{font-size:19px;padding:12px 0}blockquote{font-size:clamp(24px,6.8vw,35px)}
 }
 @media(max-height:560px){
-header{padding-block:7px;background:#112444ed}.util,.rail,.book,.dashes{display:none}
-.brand{font-size:25px}footer{padding-block:6px;background:#112444ec}
+header{padding-block:7px;background:#fffffffa}.util,.rail,.book,.dashes{display:none}
+.brand{font-size:25px}footer{padding-block:6px;background:#210d0df5}
 section{padding-block:90px}h1,h2{font-size:40px}.copy{width:85vw}
 }
 @media(prefers-reduced-motion:no-preference){
@@ -154,7 +154,7 @@ dialog[open]{animation:enter .32s both}
 <dialog id="menu" aria-label="Меню"><div class="menuHead">АрхиГрупп<button class="circle" aria-label="Закрыть меню">×</button></div>
 <nav><a href="#home">Главная</a><a href="#legenda">Легенда-155</a><a href="#stolichny">Столичный</a><a href="#services">Услуги</a><a href="#about">О компании</a><a href="#reviews">Отзывы</a><a href="#contact">Контакты</a></nav>
 <p>Независимая концепция сайта. Визуализация ЖК «Легенда-155» из <a href="https://tolknews.ru/nedvizimost/211720-legenda-sovremenniy-zhk-na-meste-legendarnogo-zamka-na-malahova"><u>«Толка»</u></a>, фото ЖК «Столичный» из <a href="https://altai.aif.ru/realty/v_barnaule_poyavilsya_pervyy_nastoyashchiy_neboskreb"><u>АиФ</u></a>.</p>
-<p>Версии сайта</p><div class="archive"><a href="versions/v1/">v1</a><a href="versions/v2/">v2</a><a href="versions/v3/">v3</a><a href="versions/v4/">v4</a><a href="versions/v5/">v5</a><a href="versions/v6/">v6</a><a href="versions/v7/">v7</a></div></dialog>
+<p>Версии сайта</p><div class="archive"><a href="versions/v1/">v1</a><a href="versions/v2/">v2</a><a href="versions/v3/">v3</a><a href="versions/v4/">v4</a><a href="versions/v5/">v5</a><a href="versions/v6/">v6</a><a href="versions/v7/">v7</a><a href="versions/v8/" aria-current="page">v8</a></div></dialog>
 <script>
 (()=>{
 const T_END=6;
