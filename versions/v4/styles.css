@@ -45,3 +45,5 @@ body{background:var(--paper)}
 @media(max-width:700px){.hero-title-row{padding:32px 0 25px}.hero h1{font-size:clamp(51px,10.5vw,74px);letter-spacing:-.085em}.hero-title-row>p{border-left:0;border-top:1px solid var(--red);padding:11px 0 0;margin-top:22px}.hero-visual{height:410px;min-height:0}.project-grid{grid-template-columns:1fr;gap:44px}.project-card:nth-child(2){margin-top:0}.project-photo,.project-card:nth-child(2) .project-photo{height:300px}.review-track{grid-template-columns:1fr}.js-motion .project-card:nth-child(2){transition-delay:0s}}
 @media(max-width:380px){.hero h1{font-size:47px}}
 @media(prefers-reduced-motion:reduce){.js-motion .hero h1 .line>span,.js-motion .hero-title-row>p{animation:none;opacity:1;transform:none}.js-motion .reveal{opacity:1;transform:none;transition:none}.hero-visual img,.magnet,.project-photo .round-arrow,.header-link,.contact-button{transition:none}}
+.js-motion .hero h1>.line{color:var(--ink)}.js-motion .hero h1>.line>span{color:inherit}.js-motion .hero h1>.line>span span{color:var(--red)}
+
