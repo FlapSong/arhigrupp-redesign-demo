@@ -4,7 +4,7 @@
 
 ## Текущее направление
 
-Версия 5 опирается на отраслевую структуру [ConBiz на GrayGrids](https://graygrids.com/templates/conbiz-free-bootstrap-template-for-construction-and-builder-company): крупный первый экран, направления работы и портфолио. Визуальный язык и код сделаны заново для АрхиГрупп. Кнопки и раскрывающиеся блоки услуг разработаны с опорой на [Preline Buttons](https://preline.co/docs/components/buttons.html) и [Preline Accordion](https://preline.co/docs/components/accordion.html). Раскрытие работает на нативном `details`, без загрузки библиотеки. Анимация первого экрана короткая и отключается при reduced motion. Права на коммерческое повторное использование фотографий не подтверждены.
+Версия 6 развивает направление v5 на основе [ConBiz на GrayGrids](https://graygrids.com/templates/conbiz-free-bootstrap-template-for-construction-and-builder-company). Увеличен текст, перебалансирован блок о компании, добавлены анимации при прокрутке и наведении. Кнопки и раскрывающиеся блоки услуг разработаны с опорой на [Preline Buttons](https://preline.co/docs/components/buttons.html) и [Preline Accordion](https://preline.co/docs/components/accordion.html). Раскрытие работает на нативном `details`, без загрузки библиотеки. Появления запускаются через один IntersectionObserver и отключаются при reduced motion. Права на коммерческое повторное использование фотографий не подтверждены.
 
 ## Проверка фактов и источники
 
@@ -33,5 +33,5 @@
 
 ## Публикация
 
-GitHub Pages публикует текущий вариант из корня `main`: https://flapsong.github.io/arhigrupp-redesign-demo/ . Архивы версий: `/versions/v1/`, `/versions/v2/`, `/versions/v3/`, `/versions/v4/`, `/versions/v5/`. Следующие снимки сохранять в `versions/v6/` и далее, не перезаписывая старые версии.
+GitHub Pages публикует текущий вариант из корня `main`: https://flapsong.github.io/arhigrupp-redesign-demo/ . Архивы версий: `/versions/v1/`, `/versions/v2/`, `/versions/v3/`, `/versions/v4/`, `/versions/v5/`, `/versions/v6/`. Следующие снимки сохранять в `versions/v7/` и далее, не перезаписывая старые версии.
 
